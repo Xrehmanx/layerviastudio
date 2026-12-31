@@ -135,3 +135,5 @@ footer.site a[data-email]{overflow-wrap:anywhere}
  .tbtn{margin:12px 0}}
 @media(max-width:760px){footer.site>.wrap{padding:28px 20px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.lv-load{display:none}.rv{opacity:1;translate:none;scale:1}}
+
+main .note a{color:var(--tx);text-decoration:underline}
