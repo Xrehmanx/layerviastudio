@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Create account - Layervia Studio Portal</title>
+<script>(function(){try{var t=localStorage.getItem('lv_theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/app/assets/portal.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1F3A">
+</head>
+<body>
+<div data-portal-head></div>
+<main class="p-main">
+  <div class="p-wrap">
+    <div class="auth-wrap">
+      <div class="p-card auth-card" id="authBox">
+        <h1>Create your account</h1>
+        <p class="p-sub">Track your project, messages, files and invoices in one place.</p>
+        <div id="authAlert" class="alert" role="status" aria-live="polite"></div>
+        <form id="signupForm" novalidate>
+          <div class="p-stack">
+            <div class="field">
+              <label for="fullName">Full name</label>
+              <input id="fullName" name="full_name" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" type="password" autocomplete="new-password" minlength="10" required>
+              <span class="hint">At least 10 characters. Use a phrase you do not use on other sites.</span>
+            </div>
+            <div class="field">
+              <label for="password2">Confirm password</label>
+              <input id="password2" type="password" autocomplete="new-password" minlength="10" required>
+            </div>
+            <button class="btn block" type="submit" id="submitBtn">Create account</button>
+          </div>
+        </form>
+        <div class="divider">or</div>
+        <button class="google-btn" type="button" id="googleBtn">Continue with Google</button>
+        <p class="p-small p-mt-sm">If you already have an account, <a href="/app/login/">log in</a> or <a href="/app/forgot/">reset your password</a>.</p>
+        <p class="auth-alt">Already have an account? <a href="/app/login/">Log in</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+<div data-portal-foot></div>
+<script src="/assets/lv-config.js"></script>
+<script src="/app/assets/neon.js"></script>
+<script src="/app/assets/ui.js"></script>
+<script src="/app/assets/auth.js"></script>
+<script src="/app/assets/pages/signup.js"></script>
+</body>
+</html>

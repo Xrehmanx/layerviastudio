@@ -1,0 +1,14 @@
+# Do not upload backend source, local env files or tooling to the public site.
+.env
+.env.*
+.neon
+.vercel
+.git
+.cloud-attachments
+node_modules
+neon
+neon.ts
+scripts
+GUIDE.md
+package.json
+package-lock.json

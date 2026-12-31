@@ -1,0 +1,20 @@
+{
+ "name": "Layervia Studio Web Works",
+ "short_name": "Web Works",
+ "start_url": "/index.html",
+ "display": "standalone",
+ "background_color": "#080815",
+ "theme_color": "#080815",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+-- Layervia Studio on Neon: make your own account an admin.
+--
+-- 1. First sign up in the portal (/app/signup/) with the email you want to use.
+-- 2. Run the apply script with the email filled in, or paste the update into the
+--    Neon SQL editor:
+--
+--    update public.profiles p
+--    set role = 'admin'
+--    from neon_auth."user" u
+--    where u.id = p.id and u.email = 'you@example.com';
+--
+-- 3. After that, open /app/admin/. The portal asks you to set up two-factor (TOTP)
+--    before it shows admin data or lets you change anything. The database also
+--    requires an active row in admin_mfa_sessions.
+--
+-- Check the result:
+-- select p.id, u.email, p.role, p.created_at
+-- from public.profiles p join neon_auth."user" u on u.id = p.id
+-- where p.role = 'admin';
+--
+-- Remove admin access again:
+-- update public.profiles set role = 'client' where id = (select id from neon_auth."user" where email = 'you@example.com');

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Set new password - Layervia Studio Portal</title>
+<script>(function(){try{var t=localStorage.getItem('lv_theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/app/assets/portal.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1F3A">
+</head>
+<body>
+<div data-portal-head></div>
+<main class="p-main">
+  <div class="p-wrap">
+    <div class="auth-wrap">
+      <div class="p-card auth-card" id="authBox">
+        <h1>Set a new password</h1>
+        <p class="p-sub">Choose a new password for your account.</p>
+        <div id="authAlert" class="alert" role="status" aria-live="polite"></div>
+        <div id="resetWaiting"><div class="state"><span class="spinner" aria-hidden="true"></span>Checking your reset link...</div></div>
+        <form id="resetForm" hidden novalidate>
+          <div class="p-stack">
+            <div class="field">
+              <label for="password">New password</label>
+              <input id="password" type="password" autocomplete="new-password" minlength="10" required>
+              <span class="hint">At least 10 characters. Use a phrase you do not use on other sites.</span>
+            </div>
+            <div class="field">
+              <label for="password2">Confirm new password</label>
+              <input id="password2" type="password" autocomplete="new-password" minlength="10" required>
+            </div>
+            <button class="btn block" type="submit" id="submitBtn">Update password</button>
+          </div>
+        </form>
+        <div id="resetDone" hidden>
+          <div class="p-stack">
+            <a class="btn block" href="/app/">Go to my dashboard</a>
+            <a class="btn ghost block" href="/app/login/">Log in</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<div data-portal-foot></div>
+<script src="/assets/lv-config.js"></script>
+<script src="/app/assets/neon.js"></script>
+<script src="/app/assets/ui.js"></script>
+<script src="/app/assets/auth.js"></script>
+<script src="/app/assets/pages/reset.js"></script>
+</body>
+</html>
