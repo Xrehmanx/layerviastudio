@@ -44,5 +44,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/privacy/",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/index.html",
+      "destination": "/privacy",
+      "permanent": true
+    }
   ]
 }
