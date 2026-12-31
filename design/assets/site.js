@@ -76,7 +76,7 @@ if(btn&&nav){
  d.addEventListener('click',function(e){if(head&&!head.contains(e.target))close()});
  d.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 }
-var main=d.querySelector('main');if(main){main.id=main.id||'main';var s=d.createElement('a');s.className='skip';s.href=location.pathname+location.search+'#'+main.id;s.textContent='Skip to content';d.body.insertBefore(s,d.body.firstChild)}
+var main=d.querySelector('main');if(main){main.id=main.id||'main';if(!main.hasAttribute('tabindex'))main.setAttribute('tabindex','-1');var s=d.createElement('a');s.className='skip';s.href=location.pathname+location.search+'#'+main.id;s.textContent='Skip to content';d.body.insertBefore(s,d.body.firstChild)}
 })();
 
 /* ===== Layervia app layer: login link, quote backend, chat assistant ===== */
