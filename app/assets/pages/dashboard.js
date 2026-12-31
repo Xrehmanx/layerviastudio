@@ -63,7 +63,7 @@
       if (!projects.length) {
         html += '<div class="state"><strong>No projects yet.</strong><br>Tell us what you need and we will set up your project here.' +
           '<div class="p-actions p-mt-sm" style="justify-content:center">' +
-          '<a class="btn small" href="/contact.html">Get a free quote</a>' +
+          '<a class="btn small" href="/contact">Get a free quote</a>' +
           '<a class="btn small wa" href="' + LV.WA_URL + '" target="_blank" rel="noopener">WhatsApp us</a></div></div>';
       } else {
         html += '<div class="p-grid two">' + projects.map(function (p) {

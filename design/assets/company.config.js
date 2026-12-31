@@ -15,45 +15,45 @@ window.CO = {
    "name": "Layervia Studio Web Works",
    "color": "#818CF8",
    "tagline": "Websites designed to win trust.",
-   "url": "../web/index.html"
+   "url": "../web/"
   },
   {
    "id": "stores",
    "name": "Layervia Studio Commerce Works",
    "color": "#F59E0B",
    "tagline": "Stores of every size, built to sell.",
-   "url": "../commerce/index.html"
+   "url": "../commerce/"
   },
   {
    "id": "design",
    "name": "Layervia Studio Design Works",
    "color": "#F472B6",
    "tagline": "Brands and interfaces people remember.",
-   "url": "../design/index.html"
+   "url": "../design/"
   },
   {
    "id": "growth",
    "name": "Layervia Studio Growth Lab",
    "color": "#F87171",
    "tagline": "Campaigns you can measure.",
-   "url": "../growth/index.html"
+   "url": "../growth/"
   },
   {
    "id": "automation",
    "name": "Layervia Studio Automation Labs",
    "color": "#E2E8F0",
    "tagline": "Less manual work, more done.",
-   "url": "../automation/index.html"
+   "url": "../automation/"
   },
   {
    "id": "mobile",
    "name": "Layervia Studio Mobile Lab",
    "color": "#34D399",
    "tagline": "Android apps built to be used.",
-   "url": "../mobile/index.html"
+   "url": "../mobile/"
   }
  ],
- "motherUrl": "../index.html",
+ "motherUrl": "../",
  "tiers": [
   {
    "name": "Mini services",

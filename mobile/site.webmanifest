@@ -1,7 +1,7 @@
 {
  "name": "Layervia Studio Mobile Lab",
  "short_name": "Mobile Lab",
- "start_url": "/index.html",
+ "start_url": "/",
  "display": "standalone",
  "background_color": "#021611",
  "theme_color": "#021611",

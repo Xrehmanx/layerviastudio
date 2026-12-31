@@ -1,7 +1,7 @@
 {
  "name": "Layervia Studio Automation Labs",
  "short_name": "Automation Labs",
- "start_url": "/index.html",
+ "start_url": "/",
  "display": "standalone",
  "background_color": "#080B11",
  "theme_color": "#080B11",

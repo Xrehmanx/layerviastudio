@@ -1,7 +1,7 @@
 {
  "name": "Layervia Studio Design Works",
  "short_name": "Design Works",
- "start_url": "/index.html",
+ "start_url": "/",
  "display": "standalone",
  "background_color": "#250713",
  "theme_color": "#250713",

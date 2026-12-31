@@ -161,7 +161,7 @@ function answerStudio(text: string, key: string): ChatReply | null {
   const priceIntent = /\b(price|prices|pricing|cost|costs|how much|rates?|charges?|budget|fees?|packages?|plans?|quote)\b/.test(t);
   const timeIntent = /\b(delivery|deliver|turnaround|how long|days|weeks|timeline|duration)\b/.test(t);
   const from = s.from ? ` Starting from ${s.from.pack}: ${rs(s.from.pkr)} or ${usd(s.from.usd)}.` : '';
-  const link = `\n\nFull rate card: ${studioLink(s)}pricing.html`;
+  const link = `\n\nFull rate card: ${studioLink(s)}pricing`;
 
   if (priceIntent) {
     const lines = s.packages.slice(0, 6).map((p: AnyObj) =>
@@ -274,7 +274,7 @@ export function localAnswer(text: string): ChatReply {
     const list = K.studios.map((s: AnyObj) =>
       `- ${s.name}: ${s.summary}${s.from ? ` From ${rs(s.from.pkr)} / ${usd(s.from.usd)}.` : ''}`).join('\n');
     return {
-      reply: `Layervia Studio has six studios under one roof:\n${list}\n\nSee all studios: ${SITE}/studios.html`,
+      reply: `Layervia Studio has six studios under one roof:\n${list}\n\nSee all studios: ${SITE}/studios`,
       handoff: false,
       showWhatsApp: false,
       source: 'local',
@@ -288,7 +288,7 @@ export function localAnswer(text: string): ChatReply {
     return {
       reply:
         `Each studio has mini services, core packages and premium work. Starting prices:\n${lines.join('\n')}\n\n` +
-        `Bundles:\n${bundles}\n\nFull rate cards: ${SITE}/pricing.html. Final price is confirmed in writing after we agree the scope.`,
+        `Bundles:\n${bundles}\n\nFull rate cards: ${SITE}/pricing. Final price is confirmed in writing after we agree the scope.`,
       handoff: false,
       showWhatsApp: false,
       source: 'local',
@@ -298,12 +298,12 @@ export function localAnswer(text: string): ChatReply {
   if (/\b(bundle|bundles|combo|package deal|discount|all in one)\b/.test(t)) {
     const bundles = K.bundles.map((b: AnyObj) =>
       `- ${b.name} (${rs(b.pkr)} or ${usd(b.usd)}): ${b.pitch} Includes: ${b.inc.join(', ')}.`).join('\n');
-    return { reply: `Bundles combine several studios:\n${bundles}\n\nSee ${SITE}/pricing.html`, handoff: false, showWhatsApp: false, source: 'local' };
+    return { reply: `Bundles combine several studios:\n${bundles}\n\nSee ${SITE}/pricing`, handoff: false, showWhatsApp: false, source: 'local' };
   }
 
   if (/\b(process|how it works|how do you work|steps|get started|start a project|begin|workflow of project)\b/.test(t)) {
     return {
-      reply: `Our process:\n${K.process.map((x: string, i: number) => `${i + 1}. ${x}`).join('\n')}\n\nYou get a free quote on the contact page: ${SITE}/contact.html`,
+      reply: `Our process:\n${K.process.map((x: string, i: number) => `${i + 1}. ${x}`).join('\n')}\n\nYou get a free quote on the contact page: ${SITE}/contact`,
       handoff: false,
       showWhatsApp: false,
       source: 'local',
@@ -312,7 +312,7 @@ export function localAnswer(text: string): ChatReply {
 
   if (/\b(founder|ceo|who (runs|owns|started|is behind)|who made|owner|nyvrah)\b/.test(t)) {
     return {
-      reply: `Layervia Studio is founder-led. The founder and CEO is known as Nyvrah R. The studio shares no photo of the founder — "No face, only the work." Read more: ${SITE}/founder.html`,
+      reply: `Layervia Studio is founder-led. The founder and CEO is known as Nyvrah R. The studio shares no photo of the founder — "No face, only the work." Read more: ${SITE}/founder`,
       handoff: false,
       showWhatsApp: false,
       source: 'local',

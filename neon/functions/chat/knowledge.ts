@@ -132,7 +132,7 @@ export const KNOWLEDGE = {
       "name": "Layervia Studio Web Works",
       "tagline": "Websites designed to win trust.",
       "summary": "Websites and web apps: link-in-bio pages, business sites, custom sites, web app MVPs and full web products.",
-      "url": "web/index.html",
+      "url": "web/",
       "from": {
         "pack": "Quick Fix Hour",
         "pkr": 1500,
@@ -363,7 +363,7 @@ export const KNOWLEDGE = {
       "name": "Layervia Studio Commerce Works",
       "tagline": "Stores of every size, built to sell.",
       "summary": "Online stores of every type and budget: order pages, Shopify stores and custom-coded stores, plus five own themes (Tessera, Verdant, Voltage, Atelier and Hearth) and a Theme Maker.",
-      "url": "commerce/index.html",
+      "url": "commerce/",
       "from": {
         "pack": "Store Fix Hour",
         "pkr": 2000,
@@ -576,7 +576,7 @@ export const KNOWLEDGE = {
       "name": "Layervia Studio Design Works",
       "tagline": "Brands and interfaces people remember.",
       "summary": "Logos, brand identities, social media design and UI/UX design for websites and apps.",
-      "url": "design/index.html",
+      "url": "design/",
       "from": {
         "pack": "Business Card Design",
         "pkr": 1500,
@@ -816,7 +816,7 @@ export const KNOWLEDGE = {
       "name": "Layervia Studio Growth Lab",
       "tagline": "Campaigns you can measure.",
       "summary": "Marketing campaigns, landing pages and reporting that tie spend to results.",
-      "url": "growth/index.html",
+      "url": "growth/",
       "from": {
         "pack": "Profile Optimization",
         "pkr": 3000,
@@ -994,7 +994,7 @@ export const KNOWLEDGE = {
       "name": "Layervia Studio Automation Labs",
       "tagline": "Less manual work, more done.",
       "summary": "Workflow automation, WhatsApp and AI chat setups, integrations and custom business software.",
-      "url": "automation/index.html",
+      "url": "automation/",
       "from": {
         "pack": "Form to Sheet to Email",
         "pkr": 4000,
@@ -1185,7 +1185,7 @@ export const KNOWLEDGE = {
       "name": "Layervia Studio Mobile Lab",
       "tagline": "Android apps built to be used.",
       "summary": "Design and development of Android apps, from idea to Google Play release.",
-      "url": "mobile/index.html",
+      "url": "mobile/",
       "from": {
         "pack": "Android Fix Hour",
         "pkr": 3000,

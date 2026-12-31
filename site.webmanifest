@@ -1,7 +1,7 @@
 {
  "name": "Layervia Studio",
  "short_name": "Layervia Studio",
- "start_url": "/index.html",
+ "start_url": "/",
  "display": "standalone",
  "background_color": "#0B1F3A",
  "theme_color": "#0B1F3A",

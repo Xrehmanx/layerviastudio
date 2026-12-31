@@ -1,7 +1,7 @@
 {
  "name": "Layervia Studio Commerce Works",
  "short_name": "Commerce Works",
- "start_url": "/index.html",
+ "start_url": "/",
  "display": "standalone",
  "background_color": "#220F04",
  "theme_color": "#220F04",

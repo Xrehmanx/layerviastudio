@@ -114,7 +114,7 @@
     var priceIntent = /\b(price|prices|pricing|cost|costs|how much|rates?|charges?|budget|fees?|packages?|plans?|quote)\b/.test(t);
     var timeIntent = /\b(delivery|deliver|turnaround|how long|days|weeks|timeline|duration)\b/.test(t);
     var from = s.from ? ' Starting from ' + s.from.pack + ': ' + rs(s.from.pkr) + ' or ' + usd(s.from.usd) + '.' : '';
-    var link = '\n\nFull rate card: ' + (SITE + '/' + s.key + '/pricing.html');
+    var link = '\n\nFull rate card: ' + (SITE + '/' + s.key + '/pricing');
     if (priceIntent) {
       var lines = s.packages.slice(0, 6).map(function (p) {
         return '- ' + p.name + ': ' + rs(p.pkr) + ' or ' + usd(p.usd) + (p.delivery ? ' (' + p.delivery + ')' : '');
@@ -186,7 +186,7 @@
       var list = K.studios.map(function (s) {
         return '- ' + s.name + ': ' + s.summary + (s.from ? ' From ' + rs(s.from.pkr) + ' / ' + usd(s.from.usd) + '.' : '');
       }).join('\n');
-      return reply('Layervia Studio has six studios under one roof:\n' + list + '\n\nSee all studios: ' + SITE + '/studios.html', false, false);
+      return reply('Layervia Studio has six studios under one roof:\n' + list + '\n\nSee all studios: ' + SITE + '/studios', false, false);
     }
 
     if (priceIntent) {
@@ -195,23 +195,23 @@
       });
       var bundles = K.bundles.map(function (b) { return '- ' + b.name + ': ' + rs(b.pkr) + ' or ' + usd(b.usd); }).join('\n');
       return reply('Each studio has mini services, core packages and premium work. Starting prices:\n' + lines.join('\n') +
-        '\n\nBundles:\n' + bundles + '\n\nFull rate cards: ' + SITE + '/pricing.html. Final price is confirmed in writing after we agree the scope.', false, false);
+        '\n\nBundles:\n' + bundles + '\n\nFull rate cards: ' + SITE + '/pricing. Final price is confirmed in writing after we agree the scope.', false, false);
     }
 
     if (/\b(bundle|bundles|combo|package deal|discount|all in one)\b/.test(t)) {
       var bl = K.bundles.map(function (b) {
         return '- ' + b.name + ' (' + rs(b.pkr) + ' or ' + usd(b.usd) + '): ' + b.pitch + ' Includes: ' + b.inc.join(', ') + '.';
       }).join('\n');
-      return reply('Bundles combine several studios:\n' + bl + '\n\nSee ' + SITE + '/pricing.html', false, false);
+      return reply('Bundles combine several studios:\n' + bl + '\n\nSee ' + SITE + '/pricing', false, false);
     }
 
     if (/\b(process|how it works|how do you work|steps|get started|start a project|begin|workflow of project)\b/.test(t)) {
       return reply('Our process:\n' + K.process.map(function (x, i) { return (i + 1) + '. ' + x; }).join('\n') +
-        '\n\nYou get a free quote on the contact page: ' + SITE + '/contact.html', false, false);
+        '\n\nYou get a free quote on the contact page: ' + SITE + '/contact', false, false);
     }
 
     if (/\b(founder|ceo|who (runs|owns|started|is behind)|who made|owner|nyvrah)\b/.test(t)) {
-      return reply('Layervia Studio is founder-led. The founder and CEO is known as Nyvrah R. The studio shares no photo of the founder — "No face, only the work." Read more: ' + SITE + '/founder.html', false, false);
+      return reply('Layervia Studio is founder-led. The founder and CEO is known as Nyvrah R. The studio shares no photo of the founder — "No face, only the work." Read more: ' + SITE + '/founder', false, false);
     }
 
     if (/\b(who are you|what is layervia|about layervia|about you|where are you|location|based|office|address|lahore|pakistan|do you work (abroad|international|outside))\b/.test(t)) {

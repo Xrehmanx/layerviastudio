@@ -185,7 +185,7 @@
     host.innerHTML =
       '<footer class="p-foot"><div class="p-wrap p-row">' +
         '<span>&copy; ' + new Date().getFullYear() + ' Layervia Studio. All rights reserved.</span>' +
-        '<span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact.html">Contact</a></span>' +
+        '<span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact">Contact</a></span>' +
       '</div></footer>';
   };
 })();
